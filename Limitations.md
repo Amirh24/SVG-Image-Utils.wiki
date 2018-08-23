@@ -1,7 +1,7 @@
 In order for the utility to work, the SVG images needs to be in a certain type of form that fulfills the following properties:
 
-    * The first child of the <svg> tag has to be <defs> and <defs> first child has to be <style>.
-    * The classes names inside the style tag has to be in the form of "cls-x" while x is an integer (cls-1, cls-2 etc...)
+* The first child of the <svg> tag has to be <defs> and <defs> first child has to be <style>.
+* The classes names inside the style tag has to be in the form of "cls-x" while x is an integer (cls-1, cls-2 etc...)
 
 For example:
 
