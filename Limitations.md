@@ -5,7 +5,7 @@ In order for the utility to work, the SVG images needs to be in a certain type o
 
 For example:
 
-<svg
+    <svg
 
 	xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4000 4000">
 
